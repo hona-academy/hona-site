@@ -13,4 +13,4 @@ Como usar:
 4. Para adicionar pagamentos, substitua o href dos botões pelos links públicos do Mercado Pago.
 
 Esta versão não depende de React, Next.js, Node.js ou do ChatGPT Sites.
-
+Repositorio da Hona Academy
