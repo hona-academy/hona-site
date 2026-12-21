@@ -702,3 +702,5 @@ footer > a:last-child { padding-bottom: 4px; border-bottom: 1px solid rgba(255,2
 .management-copy .service-topline { justify-content: center; }
 .management-copy .management-brand { margin-left: auto; margin-right: auto; }
 .management-copy .management-kicker { text-align: center; }
+.service-brand-logo { margin-top: 48px; }
+.service-brand-logo + h3 { margin-top: 34px; }
