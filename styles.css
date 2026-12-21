@@ -251,7 +251,7 @@ a:hover .arrow-down, a:focus-visible .arrow-down { transform: translateY(2px); }
 .areas-hona { padding: 64px clamp(24px, 6vw, 94px) 70px; background: var(--paper); border-top: 1px solid rgba(6,6,6,.08); }
 .areas-intro { max-width: 1280px; margin: 0 auto 34px; }
 .areas-intro h2 { max-width: 640px; margin: 14px 0 0; font-size: clamp(26px, 2.8vw, 40px); line-height: 1.08; letter-spacing: -.045em; }
-.areas-grid { max-width: 1280px; margin: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.areas-grid { max-width: 1280px; margin: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .area-tile { position: relative; min-height: 236px; padding: 28px 24px; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 22px; background: var(--ivory); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
 .area-tile:hover, .area-tile:focus-visible { transform: translateY(-4px); border-color: rgba(223,164,79,.65); background: var(--sand); }
 .area-icon { width: 44px; height: 44px; display: grid; place-items: center; margin-bottom: 20px; color: var(--gold-deep); }
