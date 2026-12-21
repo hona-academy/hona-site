@@ -696,3 +696,6 @@ footer > a:last-child { padding-bottom: 4px; border-bottom: 1px solid rgba(255,2
 
 .management-brand { display: block; width: min(300px, 70%); height: auto; margin-top: 34px; }
 .management-brand + .management-kicker { margin-top: 18px; }
+
+.service-brand-logo { display: block; width: min(240px, 80%); height: auto; margin-top: 26px; }
+.service-brand-logo + h3 { margin-top: 14px; }
