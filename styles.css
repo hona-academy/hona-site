@@ -704,3 +704,8 @@ footer > a:last-child { padding-bottom: 4px; border-bottom: 1px solid rgba(255,2
 .management-copy .management-kicker { text-align: center; }
 .service-brand-logo { margin-top: 48px; }
 .service-brand-logo + h3 { margin-top: 34px; }
+.service-card-head .service-topline { justify-content: center; }
+.service-card-head .platform-choice { justify-content: center; }
+.service-card-head .service-brand-logo { margin-left: auto; margin-right: auto; }
+.service-brand-logo + h3 { margin-top: 56px; }
+.service-card-head .service-brand-logo + h3 { text-align: center; }
